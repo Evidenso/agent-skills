@@ -46,6 +46,17 @@ curl -fsSL https://raw.githubusercontent.com/Evidenso/agent-skills/main/cursor/e
 
 Use `~/.cursor/rules/` instead of `.cursor/rules/` to get it in every project.
 
+Lovable can import the focused Design Feedback workflow directly. Open
+**Settings → Skills → Add → Import from GitHub**, then paste:
+
+```text
+https://github.com/Evidenso/agent-skills/tree/main/lovable-design-feedback
+```
+
+Invoke it in a project with `/lovable-design-feedback` when you want Evidenso
+to test the published app, propose evidence-backed changes, and wait for your
+approval before editing.
+
 ### 2. Connect the server
 
 Claude Code:
@@ -74,6 +85,10 @@ Cursor, in `~/.cursor/mcp.json` or `.cursor/mcp.json`:
 
 Cursor asks you to approve a new MCP server before it will use it. Approve
 Evidenso in the MCP settings, or run `cursor-agent mcp enable evidenso`.
+
+Lovable: open **Connectors**, choose the custom **MCP** card labelled
+**Connect your own MCP**, enter `https://api.evidenso.com/mcp/`, and use OAuth.
+Do not use the MCP registry form.
 
 ### Sign in
 
@@ -108,10 +123,10 @@ out of 14.
 
 ## What is in this repo
 
-Two text files and nothing else:
-
 - `evidenso-research/SKILL.md`, the skill, in the [Agent Skills](https://agentskills.io) format
 - `cursor/evidenso-research.mdc`, the same routing rules in Cursor's format
+- `lovable-design-feedback/SKILL.md`, the approval-gated Lovable workflow for
+  testing a published product and proposing changes
 
 No code runs. There are no scripts, no install hooks and no network calls in
 these files. Your agent reads the text and decides which tool to call. Every
