@@ -15,6 +15,7 @@ Identify the exact published public URL and route that matches the request.
 - Use the project's published URL from Lovable context when it is unambiguous.
 - If several routes could be intended, ask one concise question.
 - If the project is not published, ask the user to publish it or provide a public Share Preview link.
+- If the requested route requires sign-in, stop and explain that this Lovable workflow currently tests public pages only. Offer to test a public landing page instead. Never ask for or pass application credentials.
 - Never claim that unpublished editor changes were tested.
 
 ## 2. Select the audience
@@ -42,6 +43,7 @@ Wait for the complete Evidenso result before interpreting it.
 First validate the run:
 
 - Distinguish voluntary participant abandonment from browser, capture, or tool failure.
+- If participants only reached a login screen, stop and report that the protected product was not tested.
 - If no usable participant evidence was collected, report the technical failure and stop. Do not invent product recommendations.
 - Consolidate observations with the same root cause. Do not present three variations of one problem as three independent findings.
 
