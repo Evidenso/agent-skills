@@ -85,7 +85,7 @@ to copy and nothing to paste into a config file.
 
 Ask your agent a normal research question, without naming any tool:
 
-> Run a quick survey with wealth managers about automated meeting preparation.
+> Run a quick survey with one of my Evidenso societies about their biggest frustration with the tools they use today.
 
 It should call the Evidenso survey tool and come back with results from the
 panel. If it answers from its own knowledge instead, the skill is not loaded.
