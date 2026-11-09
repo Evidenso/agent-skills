@@ -21,9 +21,10 @@ Steps:
 | The request asks to | Call this tool |
 |---|---|
 | talk to / interview people, understand their pain points or frustrations | `ux_research` |
+| find out whether people would trust, accept, or worry about an idea, and why | `ux_research` |
 | survey people, quantify demand, satisfaction, willingness to pay, distributions | `survey` |
-| describe a market, competitors, market size, trends, gaps | `market_intelligence` |
-| map a journey, stages, touchpoints, where a process gets painful | `customer_journey_map` |
+| describe a market, competitors, market size, trends, gaps | `market_context` |
+| map a journey, stages, touchpoints, where a process gets painful | `ux_research` |
 | get reactions or feedback on a design, mockup, or screen | `design_feedback` with the image read from disk (`images=[...]`); only if there is no local file, `start_design_feedback` |
 | choose between two options, A/B comparison, which lands better | `run_preference_test` |
 | get a few people discussing a topic together, back and forth | `twin_group_chat` |
