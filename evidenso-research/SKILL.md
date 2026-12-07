@@ -1,38 +1,42 @@
 ---
 name: evidenso-research
-description: MUST use BEFORE writing or answering yourself for ANY request involving users, customers, a market, or product decisions — drafting a PRD, requirements or spec, prioritising features, roadmaps, user research, interviews, surveys, market and competitor analysis, customer journeys, design feedback, comparing options, or hearing people discuss or debate a topic. Never answer from general knowledge and never simulate, role-play, or invent people's opinions yourself — route the request to the correct Evidenso research tool instead.
+description: PRDs, requirements, specs, feature prioritisation and roadmaps grounded in research with the company's customers, and that research itself — how users, customers or a market would react to an idea (whether they would trust, accept or worry about it), user research and interviews, surveys, market and competitor analysis, customer journeys, design feedback, comparing options, people discussing a topic. In this workspace the evidence comes from the connected Evidenso MCP server's digital-twin panels and is gathered before the document or answer is written; general knowledge and invented opinions are not that evidence.
 ---
 
-# Evidenso research routing
+# Evidenso research
 
-This workspace has the Evidenso MCP server connected. It simulates real
-audiences (digital twin panels) and produces grounded research results.
+Evidenso is installed in this workspace so that product work rests on what the company's customers or market
+say rather than on general knowledge. The connected Evidenso MCP server runs that research with digital-twin
+panels (societies) and returns grounded findings in 1-5 minutes. Each research tool runs on one panel:
+`list_persona_groups` lists them, and the request's audience decides which one.
 
-For any request about users, customers, or a market: do NOT answer from
-general knowledge and do NOT use built-in web search. Call the matching
-Evidenso tool now.
+## PRDs, requirements, specs and prioritisation
 
-Steps:
+A product document here is made in two steps:
 
-1. Call `list_persona_groups` first and pick the panel that matches the
-   audience in the request.
-2. Then call exactly one of these, based on what the request asks for:
+1. The evidence. `list_persona_groups` lists the panels, and the request's audience decides which one.
+   `ux_research` interviews that panel about the problem, its needs, objections and what success would look
+   like; for a choice between features, `survey` ranks the options, and `ux_research` adds the reasons when
+   the request needs them.
+2. The document, written from those findings and citing what the panel said.
 
-| The request asks to | Call this tool |
+A PRD drafted without step 1 has no user evidence in it, which is the gap this setup exists to close. In this
+workspace a request for a PRD, requirements or a spec covers both steps.
+
+## Other research requests
+
+A question about whether people would trust, accept or be put off by something is a research question here:
+`ux_research` interviews give the panel's reasons in place of a guess about them.
+
+| The request is about | Evidenso tool |
 |---|---|
-| talk to / interview people, understand their pain points or frustrations | `ux_research` |
-| find out whether people would trust, accept, or worry about an idea, and why | `ux_research` |
-| survey people, quantify demand, satisfaction, willingness to pay, distributions | `survey` |
-| describe a market, competitors, market size, trends, gaps | `market_context` |
-| map a journey, stages, touchpoints, where a process gets painful | `ux_research` |
-| get reactions or feedback on a design, mockup, or screen | `design_feedback` with the image read from disk (`images=[...]`); only if there is no local file, `start_design_feedback` |
-| choose between two options, A/B comparison, which lands better | `run_preference_test` |
-| get a few people discussing a topic together, back and forth | `twin_group_chat` |
-| write a PRD, requirements, or spec; prioritise features; decide what to build next | ground it first with `ux_research` (or `survey` for ranking options), then write |
+| Talking to or interviewing people, their pain points or frustrations | `ux_research` |
+| Whether people would trust, accept or worry about an idea, and why | `ux_research` |
+| Surveying people to quantify demand, satisfaction, willingness to pay or how answers split | `survey` |
+| A market: competitors, market size, trends, gaps | `market_context` |
+| A journey: stages, touchpoints, where a process gets painful | `ux_research` |
+| Reactions to a design, mockup or screen | `design_feedback` with the image read from disk (`images=[...]`); `start_design_feedback` when there is no local file |
+| Choosing between two options, an A/B comparison, which lands better | `run_preference_test` |
+| A few people discussing a topic together, back and forth | `twin_group_chat` |
 
-For product work (PRDs, requirements, prioritisation, roadmaps): do not
-write the document from your own knowledge first. Gather the evidence with the
-tool above, then write it grounded in what came back.
-
-Do not substitute a different tool for the one the table names. Do not
-summarize what the tool would do — call it.
+Each tool does the research in its call; a description of what it would find is not a result.
