@@ -87,8 +87,9 @@ Ask your agent a normal research question, without naming any tool:
 
 > Run a quick survey with one of my Evidenso societies about their biggest frustration with the tools they use today.
 
-It should call the Evidenso survey tool and come back with results from the
-panel. If it answers from its own knowledge instead, the skill is not loaded.
+If you have more than one society, it first asks which one to use. Pick one.
+It should then call the Evidenso survey tool and come back with results from
+the panel. If it answers from its own knowledge instead, the skill is not loaded.
 Run the install command again and restart the client.
 
 ## Why the skill matters

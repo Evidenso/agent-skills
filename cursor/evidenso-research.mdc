@@ -10,6 +10,10 @@ say rather than on general knowledge. The connected Evidenso MCP server runs tha
 panels (societies) and returns grounded findings in 1-5 minutes. Each research tool runs on one panel:
 `list_persona_groups` lists them, and the request's audience decides which one.
 
+When the request names no audience and more than one panel fits, the user's choice decides. The reply is then that
+question alone, with the panels that fit, and the research runs once they pick. A review, document or answer written
+while the question is open would be general knowledge in place of the panel's findings.
+
 ## PRDs, requirements, specs and prioritisation
 
 A product document here is made in two steps:
