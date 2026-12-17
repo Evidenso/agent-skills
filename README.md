@@ -31,7 +31,15 @@ Codex:
 
 ```bash
 npx skills add Evidenso/agent-skills -a codex -g -y
+codex features disable omit_skill_descriptions
 ```
+
+The second line lets Codex read what the skill is for. Since version 0.177,
+Codex shows its model only the name of each skill, and from the name alone it
+misses most requests for PRDs and specs. The line changes a Codex setting, so
+it applies to all your projects, with or without `-g`. If Codex answers
+`Unknown feature flag`, your version shows the description already and you can
+skip it.
 
 Drop the `-g` to install into the current folder only, and drop the `-y` if
 you would rather confirm each step.
